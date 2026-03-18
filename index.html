@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جاري تحويلك إلى أخبار TV</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            text-align: center; 
+            padding-top: 100px; 
+            background-color: #f4f4f4; 
+            color: #333;
+        }
+        .box {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            display: inline-block;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        #timer { 
+            font-size: 70px; 
+            color: #27ae60; 
+            font-weight: bold; 
+            margin: 20px 0;
+        }
+        h1 { font-size: 24px; }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>مرحباً بك في أخبار TV</h1>
+        <p>سيتم نقلك للمقالة المطلوبة خلال:</p>
+        <div id="timer">10</div>
+        <p>يرجى الانتظار ثواني...</p>
+    </div>
+
+    <script>
+        let timeLeft = 10;
+        const timerElement = document.getElementById('timer');
+        
+        // الرابط الخاص بك الذي سيتم التحويل إليه
+        const myBlogUrl = "https://akhbartv124.blogspot.com/"; 
+
+        const countdown = setInterval(() => {
+            timeLeft--;
+            timerElement.textContent = timeLeft;
+
+            if (timeLeft <= 0) {
+                clearInterval(countdown);
+                window.location.href = myBlogUrl;
+            }
+        }, 1000);
+    </script>
+
+</body>
+</html>
