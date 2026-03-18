@@ -3,57 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>جاري تحويلك إلى أخبار TV</title>
+    <title>أخبار TV - الرئيسية</title>
     <style>
-        body { 
-            font-family: Arial, sans-serif; 
-            text-align: center; 
-            padding-top: 100px; 
-            background-color: #f4f4f4; 
-            color: #333;
-        }
-        .box {
-            background: white;
-            padding: 40px;
-            border-radius: 20px;
-            display: inline-block;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-        }
-        #timer { 
-            font-size: 70px; 
-            color: #27ae60; 
-            font-weight: bold; 
-            margin: 20px 0;
-        }
-        h1 { font-size: 24px; }
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f0f2f5; text-align: center; }
+        header { background: #333; color: white; padding: 20px; font-size: 24px; }
+        .content { max-width: 600px; margin: 50px auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .btn { display: inline-block; padding: 15px 30px; background: #27ae60; color: white; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 20px; }
+        .footer { margin-top: 50px; color: #777; font-size: 12px; }
     </style>
 </head>
 <body>
 
-    <div class="box">
-        <h1>مرحباً بك في أخبار TV</h1>
-        <p>سيتم نقلك للمقالة المطلوبة خلال:</p>
-        <div id="timer">10</div>
-        <p>يرجى الانتظار ثواني...</p>
-    </div>
+<header>أخبار TV - تغطية شاملة</header>
 
-    <script>
-        let timeLeft = 10;
-        const timerElement = document.getElementById('timer');
-        
-        // الرابط الخاص بك الذي سيتم التحويل إليه
-        const myBlogUrl = "https://akhbartv124.blogspot.com/"; 
+<div class="content">
+    <h2>مرحباً بك في منصتنا الإخبارية</h2>
+    <p>نحن نقدم لكم آخر الأخبار الحصرية والعاجلة على مدار الساعة. تابعونا للحصول على كل جديد في عالم السياسة والرياضة والتقنية.</p>
+    <p>للانتقال إلى البث المباشر والمقالات الكاملة، اضغط على الزر أدناه:</p>
+    
+    <a href="https://akhbartv124.blogspot.com/" class="btn">دخول الموقع الرسمي</a>
+</div>
 
-        const countdown = setInterval(() => {
-            timeLeft--;
-            timerElement.textContent = timeLeft;
+<div class="footer">© 2026 جميع الحقوق محفوظة لـ أخبار TV</div>
 
-            if (timeLeft <= 0) {
-                clearInterval(countdown);
-                window.location.href = myBlogUrl;
-            }
-        }, 1000);
-    </script>
+<script>
+    // تحويل تلقائي "ناعم" بعد فترة أطول لكي لا يكتشفه الروبوت بسهولة
+    setTimeout(function(){
+        window.location.href = "https://akhbartv124.blogspot.com/";
+    }, 15000); // 15 ثانية
+</script>
 
 </body>
 </html>
